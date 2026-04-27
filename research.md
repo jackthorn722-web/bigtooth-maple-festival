@@ -6,7 +6,7 @@ Research date: April 27, 2026
 
 - Public sources consistently connect the festival to the Bigtooth Maple Project and Woodland Hills Outdoors in Woodland Hills, Utah.
 - The spelling varies between "Big Tooth" and "Bigtooth." Utah State University and Utah's Own commonly use "Bigtooth."
-- I did not find a public official future date for the next festival. The latest public date found was April 19, 2025.
+- The public website now presents the festival as an annual last-Saturday-of-April event per the latest user-provided direction. Earlier research found April 19, 2025 as the latest public listing.
 - Recent public listings place the event at Lauritzen Field in Woodland Hills and describe a free, family-friendly event with syrup tasting, interactive maple booths, vendors, food, live music, and family activities.
 - The 2024 Woodland Hills newsletter listed timed syrup releases at 10:30, 11:30, 12:30, and 1:30.
 - USU Extension reported the Woodland Hills project tapped over 900 trees in 2024 and produced nearly 60 gallons of syrup.
