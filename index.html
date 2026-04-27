@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bigtooth Maple Festival | Woodland Hills, Utah</title>
+    <meta
+      name="description"
+      content="A Woodland Hills-inspired concept website for the Bigtooth Maple Festival, celebrating local maple tapping and Utah-made syrup."
+    />
+    <link rel="preload" href="assets/bigtooth-syrup-bottles.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="cursor-glow" data-cursor-glow aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Bigtooth Maple Festival home">
+          <img src="assets/bigtooth-logo.png" alt="" />
+          <span>Bigtooth Maple Festival</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <i data-lucide="menu" aria-hidden="true"></i>
+          <span class="sr-only">Open menu</span>
+        </button>
+        <div class="nav-links" id="site-menu">
+          <a href="#about">About</a>
+          <a href="#events">Experience</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#visit">Visit</a>
+          <a href="#sources">Research</a>
+          <a class="nav-cta" href="https://www.instagram.com/bigtooth_maple_syrup/" target="_blank" rel="noreferrer">
+            <i data-lucide="instagram" aria-hidden="true"></i>
+            Instagram
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <p class="eyebrow">Woodland Hills, Utah</p>
+          <h1 id="hero-title">Bigtooth Maple Festival</h1>
+          <p class="hero-lede">
+            A foothill harvest gathering where Woodland Hills neighbors celebrate cold spring mornings,
+            tapped canyon maples, small-batch syrup, live music, local food, and a town tradition still
+            growing tree by tree.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#visit">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              Plan Your Visit
+            </a>
+            <a class="button button-ghost" href="#sources">
+              <i data-lucide="book-open" aria-hidden="true"></i>
+              View Research
+            </a>
+          </div>
+          <dl class="hero-meta" aria-label="Festival summary">
+            <div>
+              <dt>Next Date</dt>
+              <dd>Official date TBA</dd>
+            </div>
+            <div>
+              <dt>Latest Public Listing</dt>
+              <dd>April 19, 2025</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Lauritzen Field</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="fact-strip" aria-label="Festival highlights">
+        <div class="fact-strip-inner">
+          <div>
+            <strong>Neighbor-built tradition</strong>
+            <span>Started from residents tapping local trees and sharing the harvest.</span>
+          </div>
+          <div>
+            <strong>Canyon maple syrup</strong>
+            <span>Single-ingredient syrup boiled from Woodland Hills bigtooth maple sap.</span>
+          </div>
+          <div>
+            <strong>Foothill field day</strong>
+            <span>Free activities, music, vendors, and a casual spring gathering at Lauritzen Field.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="tap-run" aria-labelledby="tap-run-title">
+        <div class="tap-run-inner">
+          <div>
+            <p class="eyebrow">From The Tap Run</p>
+            <h2 id="tap-run-title">If you see blue tubing around town, that is the season happening.</h2>
+          </div>
+          <div class="tap-run-copy">
+            <p>
+              The city newsletter describes blue tubing, barrels, and buckets attached to neighborhood
+              maples as part of the Bigtooth Maple Project. Residents are tapping "our trees" and turning
+              the sap into pure golden Bigtooth Maple Syrup.
+            </p>
+            <a href="https://www.instagram.com/bigtooth_maple_syrup/" target="_blank" rel="noreferrer">
+              <i data-lucide="instagram" aria-hidden="true"></i>
+              Follow @bigtooth_maple_syrup
+            </a>
+          </div>
+          <div class="tap-run-cards" aria-label="Tap run highlights">
+            <article>
+              <span>01</span>
+              <h3>Neighborhood trees</h3>
+              <p>Maples around Woodland Hills become part of the shared spring harvest.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Pulling taps</h3>
+              <p>The season ends when the trees say it is time, and the town celebrates the run.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Forty-minute sellout</h3>
+              <p>The newsletter says the prior year sold out in 40 minutes, leading to timed releases.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">Woodland Hills Culture</p>
+          <h2 id="about-title">A spring tapping season turned into a town gathering.</h2>
+        </div>
+        <div class="intro-grid">
+          <div class="intro-copy">
+            <p>
+              The festival fits Woodland Hills because it feels close to the land: quiet streets, canyon
+              maples above town, families lending hands, and neighbors turning a short freeze-thaw window
+              into something they can gather around. The Bigtooth Maple Project began with residents
+              tapping trees in Woodland Hills and grew into a cooperative effort connected with Utah State
+              University research.
+            </p>
+            <p>
+              Public sources describe the festival as the main chance to buy the handcrafted syrup, see how
+              sap is collected and boiled, and spend a few hours at Lauritzen Field with food, music, local
+              makers, and kids activities. The next future date is still labeled TBA because no official
+              public date was found during this build.
+            </p>
+            <div class="culture-cards" aria-label="Local festival character">
+              <div>
+                <span>Morning</span>
+                <strong>Steam from the pan</strong>
+                <p>Cool air, warm syrup, and the first bottle release of the day.</p>
+              </div>
+              <div>
+                <span>Hands-on</span>
+                <strong>Tap, tube, boil</strong>
+                <p>A simple path from tree sap to the bottle on the table.</p>
+              </div>
+              <div>
+                <span>Community</span>
+                <strong>Neighbors at the field</strong>
+                <p>Families, volunteers, vendors, and local music in one place.</p>
+              </div>
+            </div>
+          </div>
+          <aside class="status-panel" aria-labelledby="status-title">
+            <h3 id="status-title">Verified Event Snapshot</h3>
+            <ul class="check-list">
+              <li><i data-lucide="calendar-days" aria-hidden="true"></i> 2025 public listing: April 19, 10:00 AM-2:00 PM.</li>
+              <li><i data-lucide="map" aria-hidden="true"></i> Listed venue: Lauritzen Field, Woodland Hills.</li>
+              <li><i data-lucide="ticket" aria-hidden="true"></i> Recent city newsletter: free admission and free parking.</li>
+              <li><i data-lucide="sprout" aria-hidden="true"></i> USU Extension reported 900+ trees tapped in 2024.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="events" aria-labelledby="events-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Festival Rhythm</p>
+          <h2 id="events-title">Follow the day from sap to supper.</h2>
+        </div>
+        <div class="experience-tabs" role="tablist" aria-label="Festival experience categories">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-tab="taste">
+            Taste
+          </button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-tab="learn">
+            Learn
+          </button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-tab="families">
+            Families
+          </button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-tab="market">
+            Market
+          </button>
+        </div>
+        <div class="tab-panels">
+          <article class="tab-panel is-active" data-panel="taste">
+            <div>
+              <h3>Taste syrup that still feels close to the tree.</h3>
+              <p>
+                Public listings describe syrup tasting, pancake shop activity, and timed syrup releases.
+                The tone is intentionally small-batch: this is not commodity syrup, it is the town's short
+                spring run captured in glass.
+              </p>
+            </div>
+            <ul>
+              <li>Timed bottle releases have been used at 10:30, 11:30, 12:30, and 1:30.</li>
+              <li>Fresh syrup is described as delicate, caramel-forward, and floral.</li>
+              <li>Bring a small bag if you plan to shop, listen to music, and stay awhile.</li>
+            </ul>
+          </article>
+          <article class="tab-panel" data-panel="learn" hidden>
+            <div>
+              <h3>Learn the tapping craft.</h3>
+              <p>
+                Interactive booths and a Maple Discovery Center help visitors understand tree selection,
+                tapping, tubing, sap collection, boiling, and bottling without making it feel like a classroom.
+              </p>
+            </div>
+            <ul>
+              <li>Bigtooth maple is also called canyon maple and is native to Utah.</li>
+              <li>USU research connects the festival to a broader Intermountain West syrup effort.</li>
+              <li>Discovery stations are ideal for families, gardeners, students, and curious neighbors.</li>
+            </ul>
+          </article>
+          <article class="tab-panel" data-panel="families" hidden>
+            <div>
+              <h3>A relaxed field day for families.</h3>
+              <p>
+                City and media listings mention free games, crafts, a petting zoo, a photo booth, and
+                other family-friendly features. Specific attractions may vary by year.
+              </p>
+            </div>
+            <ul>
+              <li>Plan around midday if you want activities, food, and a syrup release window.</li>
+              <li>Use sun protection and layers; spring weather on the foothill bench can shift quickly.</li>
+              <li>Check current organizer updates before arrival for weather and parking notes.</li>
+            </ul>
+          </article>
+          <article class="tab-panel" data-panel="market" hidden>
+            <div>
+              <h3>Shop the field, then stay for the music.</h3>
+              <p>
+                The festival is built around local makers, food trucks, live music, and a harvest story that
+                turns spread-out mountain neighborhoods into one shared Saturday.
+              </p>
+            </div>
+            <ul>
+              <li>Look for local booths, food trucks, and live music in the central field area.</li>
+              <li>Bring cash as a backup for small vendors and variable connectivity.</li>
+              <li>Volunteer shifts have historically been short enough to enjoy the festival too.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section schedule-section" id="schedule" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <p class="eyebrow">Tap Day Flow</p>
+          <h2 id="schedule-title">A sample spring Saturday at Lauritzen Field.</h2>
+          <p>
+            This schedule uses verified 2024 and 2025 public details as a planning model. Official annual
+            times should be confirmed before attending.
+          </p>
+        </div>
+        <div class="filter-bar" aria-label="Filter schedule">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="syrup">Syrup</button>
+          <button class="filter-button" type="button" data-filter="learn">Learn</button>
+          <button class="filter-button" type="button" data-filter="family">Family</button>
+          <button class="filter-button" type="button" data-filter="market">Market</button>
+        </div>
+        <div class="timeline" aria-live="polite">
+          <article class="timeline-item" data-category="learn family market">
+            <time>10:00 AM</time>
+            <div>
+              <h3>Field Opens</h3>
+              <p>Walk the booths, find the maple displays, and settle into the field before the first rush.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="syrup">
+            <time>10:30 AM</time>
+            <div>
+              <h3>First Syrup Release</h3>
+              <p>Timed release modeled on the 2024 city newsletter plan, with limited bottles available.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="learn family">
+            <time>11:00 AM</time>
+            <div>
+              <h3>Tap Line Demonstrations</h3>
+              <p>Learn how local trees are identified, tapped, tubed, collected, boiled, and bottled.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="syrup">
+            <time>11:30 AM</time>
+            <div>
+              <h3>Second Syrup Release</h3>
+              <p>A second buying window helps spread out demand.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="family market">
+            <time>12:00 PM</time>
+            <div>
+              <h3>Music, Food, and Field Activities</h3>
+              <p>Recent listings include live music, games, crafts, vendors, food, and family activities.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="syrup">
+            <time>12:30 PM</time>
+            <div>
+              <h3>Third Syrup Release</h3>
+              <p>A midday chance for visitors arriving after the opening rush.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="syrup market">
+            <time>1:30 PM</time>
+            <div>
+              <h3>Final Syrup Release</h3>
+              <p>Final modeled release before closing. Availability is limited and can change by harvest.</p>
+            </div>
+          </article>
+          <article class="timeline-item" data-category="family market learn">
+            <time>2:00 PM</time>
+            <div>
+              <h3>Recent Public Closing Time</h3>
+              <p>Several 2025 listings show a 2:00 PM closing time; confirm annual details before attending.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section visit-section" id="visit" aria-labelledby="visit-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Visit Planner</p>
+          <h2 id="visit-title">Come ready for grass, sun, syrup, and neighbors.</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="location-panel">
+            <h3>Lauritzen Field, Woodland Hills</h3>
+            <p>
+              Recent public listings place the festival at Lauritzen Field in Woodland Hills, Utah. Expect a
+              casual community setup: grass underfoot, mountain air, local booths, and festival details that
+              can change with weather and the year's syrup run.
+            </p>
+            <div class="location-actions">
+              <a
+                class="button button-primary"
+                href="https://www.google.com/maps/search/?api=1&query=Lauritzen%20Field%20Woodland%20Hills%20Utah"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <i data-lucide="navigation" aria-hidden="true"></i>
+                Open Directions
+              </a>
+              <a class="button button-light" href="mailto:greg@alpenwild.com?subject=Bigtooth%20Maple%20Festival%20volunteer">
+                <i data-lucide="hand-heart" aria-hidden="true"></i>
+                Volunteer
+              </a>
+              <a class="button button-light" href="https://www.instagram.com/bigtooth_maple_syrup/" target="_blank" rel="noreferrer">
+                <i data-lucide="instagram" aria-hidden="true"></i>
+                Updates
+              </a>
+            </div>
+          </div>
+          <div class="planner-panel" aria-labelledby="planner-title">
+            <div class="planner-head">
+              <h3 id="planner-title">Build Your Visit</h3>
+              <span><strong data-plan-count>0</strong>/6 selected</span>
+            </div>
+            <form class="planner-form">
+              <label>
+                <input type="checkbox" value="Syrup tasting" />
+                Syrup tasting
+              </label>
+              <label>
+                <input type="checkbox" value="Timed bottle release" />
+                Timed bottle release
+              </label>
+              <label>
+                <input type="checkbox" value="Maple Discovery Center" />
+                Maple tapping demo
+              </label>
+              <label>
+                <input type="checkbox" value="Food trucks" />
+                Food trucks
+              </label>
+              <label>
+                <input type="checkbox" value="Live music and vendors" />
+                Local music and vendors
+              </label>
+              <label>
+                <input type="checkbox" value="Kids crafts and games" />
+                Kids crafts and games
+              </label>
+            </form>
+            <p class="planner-note" data-plan-note>Select a few priorities to generate a visit note.</p>
+            <button class="text-action" type="button" data-reset-plan>Reset planner</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story-section" aria-labelledby="story-title">
+        <div class="story-grid">
+          <div class="image-stack">
+            <img
+              src="assets/bigtooth-syrup-bottles.jpg"
+              alt="Rows of bottled Bigtooth Maple Syrup."
+              loading="lazy"
+            />
+            <img
+              src="assets/bigtooth-maple-identification.jpg"
+              alt="Bigtooth maple tree, leaf, seeds, and bark identification collage."
+              loading="lazy"
+            />
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow">The Tapping Story</p>
+            <h2 id="story-title">Western maple syrup with a Woodland Hills accent.</h2>
+            <p>
+              Utah's bigtooth maple, Acer grandidentatum, can be tapped for sap in the same freeze-thaw
+              season that drives maple sugaring elsewhere. In Woodland Hills, that process has a foothill
+              character: tap lines on local trees, volunteers checking the run, steam from the boil, and
+              bottles that carry a specific place with them.
+            </p>
+            <div class="stat-grid">
+              <div>
+                <strong>900+</strong>
+                <span>trees tapped in 2024, according to USU Extension.</span>
+              </div>
+              <div>
+                <strong>60 gal.</strong>
+                <span>nearly this much syrup produced in 2024.</span>
+              </div>
+              <div>
+                <strong>350</strong>
+                <span>bottles sold at the first annual festival in 2023.</span>
+              </div>
+              <div>
+                <strong>40:1</strong>
+                <span>common sap-to-syrup boiling ratio reported by Utah Farm Bureau.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" aria-labelledby="faq-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Useful Details</p>
+          <h2 id="faq-title">Good things to know before you go.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is the next festival date confirmed?</summary>
+            <p>
+              I did not find a public official date for the next future festival during this research pass
+              on April 27, 2026. The site marks the next date as TBA and cites the latest confirmed public
+              listings.
+            </p>
+          </details>
+          <details>
+            <summary>Why does the website say Bigtooth instead of Big Tooth?</summary>
+            <p>
+              Public sources use both spellings. Utah State University and Utah's Own commonly use
+              "Bigtooth" for the tree and syrup project, so this site uses that as the primary brand spelling.
+            </p>
+          </details>
+          <details>
+            <summary>Can visitors buy syrup online?</summary>
+            <p>
+              Public sources emphasize festival sales and limited annual production. The site sends visitors
+              to organizer contact channels rather than implying online sales are available.
+            </p>
+          </details>
+          <details>
+            <summary>What should visitors bring?</summary>
+            <p>
+              Plan for a casual outdoor field event: comfortable shoes, layers, sun protection, water, and a
+              bag for syrup or vendor purchases.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section sources-section" id="sources" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <p class="eyebrow">Research Notes</p>
+          <h2 id="sources-title">Source-backed content used for this concept.</h2>
+          <p>
+            This page is a researched concept, not an official municipal page. Before launch, replace the
+            placeholder date status with the organizer's confirmed date and permissioned event photography.
+          </p>
+        </div>
+        <div class="source-grid">
+          <a href="https://utahsown.org/member-directory/listing/bigtooth-maple-project/" target="_blank" rel="noreferrer">
+            <span>Utah's Own</span>
+            Bigtooth Maple Project profile, contact details, flavor notes, and 2023 sellout.
+          </a>
+          <a href="https://www.utah.gov/pmn/files/1100035.pdf" target="_blank" rel="noreferrer">
+            <span>Woodland Hills City Minutes</span>
+            2024 city sponsorship discussion, project background, tree count, and April 20 event request.
+          </a>
+          <a href="https://www.woodlandhills-ut.gov/uploads/copy-of-white-and-blue-simple-company-newsletter.pdf" target="_blank" rel="noreferrer">
+            <span>Woodland Hills Newsletter</span>
+            Lauritzen Field listing, blue tubing/tap-run language, official social update prompt, and timed syrup release plan.
+          </a>
+          <a href="https://www.instagram.com/bigtooth_maple_syrup/" target="_blank" rel="noreferrer">
+            <span>Official Instagram</span>
+            Bigtooth Maple Syrup social page linked for current updates and tap-run posts.
+          </a>
+          <a href="https://extension.usu.edu/forestry/publications/utah-forest-facts/046-alternative-tree-species-for-utah-syrup-production" target="_blank" rel="noreferrer">
+            <span>USU Extension</span>
+            Bigtooth maple identification and 2024 production scale.
+          </a>
+          <a href="https://www.utahfarmbureau.org/Article/From-Tree-to-Table-Tapping-Into-the-Sweet-Potential-of-Utah-Syrup" target="_blank" rel="noreferrer">
+            <span>Utah Farm Bureau</span>
+            Production process, 40:1 sap ratio, festival sales, and community context.
+          </a>
+          <a href="https://www.heraldextra.com/sanpete-county/2025/feb/12/maple-syrup-in-utah-yes-we-can/" target="_blank" rel="noreferrer">
+            <span>Daily Herald</span>
+            2025 festival date mention and USU Extension collaboration details.
+          </a>
+          <a href="https://www.fox13now.com/news/local-news/bengali-new-year-maple-syrup-car-shows-and-more-events-happening-across-utah-this-easter-weekend" target="_blank" rel="noreferrer">
+            <span>FOX 13</span>
+            2025 public event roundup describing free activities at Lauritzen Field.
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Bigtooth Maple Festival</strong>
+        <p>Research-backed concept website for Woodland Hills, Utah.</p>
+      </div>
+      <div class="footer-actions">
+        <a href="https://www.instagram.com/bigtooth_maple_syrup/" target="_blank" rel="noreferrer">
+          <i data-lucide="instagram" aria-hidden="true"></i>
+          Instagram
+        </a>
+        <a href="#home" class="back-top">
+          <i data-lucide="arrow-up" aria-hidden="true"></i>
+          Back to top
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
